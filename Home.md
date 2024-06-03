@@ -68,7 +68,7 @@ Luego vamos a MongoDB Compass y en nuevo coneccion dejamos por defecto y damos e
 
 Como vemos en la imagen ya estariamos conectados a la base de datos MongoDB por defecto.
 
-### Bibliografia
+# Bibliografia
 
 [https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-windows/](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-windows/)
 
