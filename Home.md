@@ -67,3 +67,10 @@ Luego vamos a MongoDB Compass y en nuevo coneccion dejamos por defecto y damos e
 ![image](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-Maiscal/assets/38108707/313c305e-e137-4008-9f18-042bcc4cf1f3)
 
 Como vemos en la imagen ya estariamos conectados a la base de datos MongoDB por defecto.
+
+### Bibliografia
+
+[https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-windows/](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-windows/)
+
+[https://learn.mongodb.com/](https://learn.mongodb.com/)
+
